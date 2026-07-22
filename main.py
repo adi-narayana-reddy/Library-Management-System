@@ -1,11 +1,12 @@
-from library import add_book, view_books
+from library import add_book, view_books, search_book
 
 while True:
 
     print("\n===== Library Management System =====")
     print("1. Add Book")
     print("2. View Books")
-    print("3. Exit")
+    print("3. Search Book")
+    print("4. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -23,6 +24,12 @@ while True:
         view_books()
 
     elif choice == "3":
+
+        title = input("Enter Book Title: ")
+
+        search_book(title)
+
+    elif choice == "4":
 
         print("\nThank You!")
         break

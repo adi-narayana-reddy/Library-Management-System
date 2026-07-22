@@ -6,3 +6,4 @@ A simple Python project to manage books.
 
 - Add Book
 - View Books
+- Search Book

@@ -18,3 +18,14 @@ def view_books():
 
     for index, book in enumerate(books, start=1):
         print(f"{index}. {book['title']} - {book['author']}")
+
+
+def search_book(title):
+    for book in books:
+        if book["title"].lower() == title.lower():
+            print("\nBook Found")
+            print(f"Title : {book['title']}")
+            print(f"Author : {book['author']}")
+            return
+
+    print("\nBook Not Found.")
