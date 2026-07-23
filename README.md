@@ -22,6 +22,10 @@ A simple command-line Library Management System built using Python.
 python main.py
 ```
 
+## Version
+
+Version 1.1
+
 ## Author
 
 Nallappa Gari Adi Narayana Reddy
