@@ -1,9 +1,27 @@
 # Library Management System
 
-A simple Python project to manage books.
+A simple command-line Library Management System built using Python.
 
 ## Features
 
 - Add Book
 - View Books
 - Search Book
+- Delete Book
+- Update Book
+
+## Technologies Used
+
+- Python
+- Git
+- GitHub
+
+## How to Run
+
+```bash
+python main.py
+```
+
+## Author
+
+Nallappa Gari Adi Narayana Reddy
