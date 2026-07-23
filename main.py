@@ -1,4 +1,4 @@
-from library import add_book, view_books, search_book, delete_book
+from library import add_book, view_books, search_book, delete_book, update_book
 
 while True:
 
@@ -7,7 +7,8 @@ while True:
     print("2. View Books")
     print("3. Search Book")
     print("4. Delete Book")
-    print("5. Exit")
+    print("5. Update Book")
+    print("6. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -37,6 +38,14 @@ while True:
         delete_book(title)
 
     elif choice == "5":
+
+        old_title = input("Enter Existing Book Title: ")
+        new_title = input("Enter New Book Title: ")
+        new_author = input("Enter New Author Name: ")
+
+        update_book(old_title, new_title, new_author)
+
+    elif choice == "6":
 
         print("\nThank You!")
         break
